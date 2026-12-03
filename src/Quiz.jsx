@@ -341,9 +341,19 @@ export default function Quiz() {
                 </a>
               </>
             ) : (
-              <a className="cta" href="https://horseracingoracleai.com/offer?utm_source=quiz&utm_medium=results">
-                Get 5 tips a day for £17/mo →
-              </a>
+              <>
+                <div className="bfcm">
+                  <span className="bftag">December deal</span>
+                  <div className="price">
+                    <span className="big5">£5<span style={{ fontSize: 22 }}>/first month</span></span>
+                    <span className="pmeta">then £17/mo<br />cancel any time</span>
+                  </div>
+                  <p>5 tips a day, every racing morning. No winner in your first 14 days and your first month is refunded in full.</p>
+                </div>
+                <a className="cta" href="https://horseracingoracleai.com/offer?utm_source=quiz&utm_medium=results&utm_campaign=dec26">
+                  Get 5 tips a day, first month £5 →
+                </a>
+              </>
             )}
             <p className="small">Your first tips email lands tomorrow morning.</p>
           </>
