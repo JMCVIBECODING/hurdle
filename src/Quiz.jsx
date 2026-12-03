@@ -341,8 +341,8 @@ export default function Quiz() {
                 </a>
               </>
             ) : (
-              <a className="cta" href="https://horseracingoracleai.com/?utm_source=quiz&utm_medium=results">
-                See the model &amp; today's tips →
+              <a className="cta" href="https://horseracingoracleai.com/offer?utm_source=quiz&utm_medium=results">
+                Get 5 tips a day for £17/mo →
               </a>
             )}
             <p className="small">Your first tips email lands tomorrow morning.</p>
